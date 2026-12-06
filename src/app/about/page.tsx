@@ -27,10 +27,9 @@ export default function AboutPage() {
         <div className="prose-page">
           <h2 className="mt-0!">Background</h2>
           <p>
-            Quillfire Labs was founded by an engineer whose professional background spans mechanical design, systems
-            engineering, model-based systems engineering (MBSE), system architecture and complex engineering
-            development. That background shapes how everything is approached — with clear requirements, careful
-            trade-offs and attention to how the whole system behaves, not just how it looks.
+            Quillfire Labs makes software that&rsquo;s dependable, intuitive and built to last. Every product is shaped
+            by careful planning and close attention to detail, so it works the way people expect and keeps improving
+            over time.
           </p>
           <h2>What we make</h2>
           <p>
