@@ -71,7 +71,7 @@ export default function Home() {
             <p className="eyebrow">Approach</p>
             <h2 id="approach-heading" className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">How we work</h2>
             <p className="mt-4 text-slate-600">
-              Rooted in mechanical design and systems engineering — applied to every product and venture.
+              Careful planning and close attention to detail, applied to every product and venture.
             </p>
           </div>
           <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
