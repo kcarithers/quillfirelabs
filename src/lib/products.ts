@@ -32,6 +32,20 @@ export const ventures: Venture[] = [
     ],
   },
   {
+    slug: "ariosifi",
+    name: "Ariosifi",
+    url: "https://ariosifi.app",
+    tagline: "Voice-free music for focus and everyday listening.",
+    summary:
+      "Continuous instrumental radio steered by a two-axis Flow Map of energy and attention, with independent ambient sound layers, a mixer and full-screen scenes. Available on the web and on Android.",
+    audience: "Anyone who works, studies or relaxes better without lyrics",
+    highlights: [
+      "Flow Map steers the music by energy and attention",
+      "Ambient sound layers with their own mixer",
+      "Full-screen scenes built for phones",
+    ],
+  },
+  {
     slug: "kodatrax",
     name: "KodaTrax",
     // url: "https://kodatrax.app", — add back when ready to promote

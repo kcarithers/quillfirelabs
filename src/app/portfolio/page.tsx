@@ -6,7 +6,7 @@ import { StatusBadge } from "@/components/VentureCard";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "NimoTrax, KodaTrax, Aethron Studios and inquisitiveMaestro — the Quillfire Labs portfolio.",
+  description: "NimoTrax, Ariosifi, KodaTrax, Aethron Studios and inquisitiveMaestro — the Quillfire Labs portfolio.",
   alternates: { canonical: "/portfolio" },
 };
 

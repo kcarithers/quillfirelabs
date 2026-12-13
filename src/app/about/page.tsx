@@ -35,7 +35,8 @@ export default function AboutPage() {
           <p>
             Quillfire Labs isn&rsquo;t tied to a single industry or to software alone. The portfolio includes{" "}
             <Link href="/portfolio#nimotrax">NimoTrax</Link>, for managing tasks, rewards and savings in families and
-            groups, along with ventures in development: <Link href="/portfolio#kodatrax">KodaTrax</Link>, a team
+            groups, and <Link href="/portfolio#ariosifi">Ariosifi</Link>, voice-free music for focus and everyday
+            listening, along with ventures in development: <Link href="/portfolio#kodatrax">KodaTrax</Link>, a team
             management app for small-sided youth soccer, <Link href="/portfolio#aethron-studios">Aethron Studios</Link>{" "}
             and <Link href="/portfolio#inquisitivemaestro">inquisitiveMaestro</Link>.
           </p>
